@@ -1,83 +1,255 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booking - Visit Ethiopia</title>
+
+    <title>Book Your Stay | Visit Ethiopia</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <h1>Book Your Stay in Ethiopia</h1>
-        <p>Plan your trip and enjoy the beauty of Ethiopia.</p>
 
-        <nav>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="index.html" class="logo">Visit Ethiopia<span>.</span></a>
+
+        <nav class="main-nav">
             <a href="index.html">Home</a>
             <a href="destinations.html">Destinations</a>
-            <a href="booking.html">Booking</a>
+            <a href="booking.html" class="active">Booking</a>
         </nav>
+
+        <a href="destinations.html" class="nav-button">
+            Explore Places
+        </a>
     </header>
-    <hr>
-    <main>
-        <h2>Travel Booking Form</h2>
-        <p>Please fill in the information below to book your trip.</p>
-        <form>
-            <label for="name">Full Name</label><br>
-            <input type="text" id="name" name="name" required>
-            <br><br>
-            <label for="email">Email Address</label><br>
-            <input type="email" id="email" name="email" required>
-            <br><br>
 
-            <label for="phone">Phone Number</label><br>
-            <input type="tel" id="phone" name="phone" required>
-            <br><br>
-            <label for="destination">Choose Your Destination</label><br>
-            <select id="destination" name="destination" required>
-                <option value="">Select a destination</option>
-                <option value="Lalibela">Lalibela</option>
-                <option value="Sof Omar Cave">Sof Omar Cave</option>
-                <option value="Addis Ababa">Addis Ababa</option>
-                <option value="Axum">Axum</option>
-                <option value="Harar">Harar</option>
-                <option value="Simien Mountains">Simien Mountains</option>
-            </select>
-            <br><br>
 
-            <label for="checkin">Arrival Date:</label><br>
-            <input type="date" id="checkin" name="checkin" required>
-            <br><br>
+    <!-- Booking Introduction -->
+    <section class="booking-hero">
+        <div class="booking-hero-content">
+            <span class="section-label">YOUR JOURNEY STARTS HERE</span>
 
-            <label for="checkout">Departure Date:</label><br>
-            <input type="date" id="checkout" name="checkout" required>
-            <br><br>
+            <h1>Plan Your Ethiopian Adventure</h1>
 
-            <label for="guests">Number of Guests:</label><br>
-            <input type="number" id="guests" name="guests" min="1" required>
-            <br><br>
-            
-            <label for="accommodation">Accommodation Type:</label><br>
-            <select id="accommodation" name="accommodation">
-                <option value="">Select Accommodation</option>
-                <option value="luxury">Hotel</option>
-                <option value="mid-range">Guest House</option>
-                <option value="budget">Apartment</option>
-            </select>
-            <br><br>
+            <p>
+                Discover the beauty of Ethiopia and find your perfect
+                stay. Complete the booking form below to plan your trip.
+            </p>
+        </div>
+    </section>
 
-            <label for="additional-info">Additional Information:</label><br>
-            <textarea id="additional-info" name="additional-info" rows="5" cols="30"></textarea>
-            <br><br>
-            <button type="submit">Submit Booking</button>
-            <button type="reset">Clear Form</button>
+
+    <!-- Booking Form Section -->
+    <section class="booking-page-section">
+
+        <div class="booking-intro">
+            <span class="section-label">TRAVEL RESERVATION</span>
+            <h2>Book Your Stay</h2>
+
+            <p>
+                Please provide your travel details and contact
+                information in the form below.
+            </p>
+        </div>
+
+
+        <form class="booking-form">
+
+            <div class="form-heading">
+                <h3>Personal Information</h3>
+                <p>Tell us how to contact you.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+            </div>
+
+
+            <div class="form-heading">
+                <h3>Travel Information</h3>
+                <p>Choose your destination and travel dates.</p>
+            </div>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="destination">Choose Your Destination</label>
+
+                    <select id="destination" name="destination" required>
+                        <option value="">Select a destination</option>
+                        <option value="Lalibela">Lalibela</option>
+                        <option value="Sof Omar Cave">Sof Omar Cave</option>
+                        <option value="Addis Ababa">Addis Ababa</option>
+                        <option value="Axum">Axum</option>
+                        <option value="Harar">Harar</option>
+                        <option value="Simien Mountains">Simien Mountains</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkin">Arrival Date</label>
+                    <input
+                        type="date"
+                        id="checkin"
+                        name="checkin"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="checkout">Departure Date</label>
+                    <input
+                        type="date"
+                        id="checkout"
+                        name="checkout"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <input
+                        type="number"
+                        id="guests"
+                        name="guests"
+                        min="1"
+                        value="1"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="accommodation">Accommodation Type</label>
+
+                    <select id="accommodation" name="accommodation">
+                        <option value="">Select Accommodation</option>
+                        <option value="luxury">Hotel</option>
+                        <option value="mid-range">Guest House</option>
+                        <option value="budget">Apartment</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="form-heading">
+                <h3>Additional Information</h3>
+                <p>Share any special requests about your trip.</p>
+            </div>
+
+            <div class="form-group">
+                <label for="additional-info">Additional Information</label>
+
+                <textarea
+                    id="additional-info"
+                    name="additional-info"
+                    rows="5"
+                    placeholder="Write your requests here..."
+                ></textarea>
+            </div>
+
+
+            <div class="form-buttons">
+                <button type="submit" class="submit-button">
+                    Submit Booking
+                </button>
+
+                <button type="reset" class="reset-button">
+                    Clear Form
+                </button>
+            </div>
 
         </form>
-    </main>
-    <hr>
-    <footer>
-        <p> © 2026 Visit Ethiopia. All rights reserved.</p>
-        <p>Contact us: <a href="mailto:info@visitethetiopia.com">Email us</a></p>
+
+    </section>
+
+
+    <!-- Booking Footer Banner -->
+    <section class="booking-banner">
+        <h2>Your Ethiopian Journey Awaits</h2>
+
+        <p>
+            Explore historical wonders, beautiful landscapes
+            and the rich cultural diversity of Ethiopia.
+        </p>
+
+        <a href="destinations.html" class="hero-button">
+            Explore Destinations
+        </a>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>Visit Ethiopia</h2>
+
+                <p>
+                    Discover Ethiopia's history, natural beauty
+                    and diverse cultural heritage.
+                </p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="booking.html">Booking</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <a href="mailto:info@visitethetiopia.com">Email Us</a>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Visit Ethiopia. All rights reserved.
+        </p>
+
     </footer>
+
 </body>
 </html>
+```

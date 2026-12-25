@@ -1,106 +1,282 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Visit Ethiopia - Home</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visit Ethiopia | Discover. Explore. Stay.</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>Visit Ethiopia</h1>
-    <p>Explore Ethiopia. Experience History. Find Your Stay.</p>
-</header>
+    <!-- Navigation -->
+    <header class="site-header">
 
-<nav>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="booking.html">Booking</a></li>
-    </ul>
-</nav>
-
-<main>
-
-    <h1>Discover Ethiopia and Book Your Stay</h1>
-
-    <h2>Welcome to Visit Ethiopia</h2>
-
-    <p>
-        Welcome to Visit Ethiopia, your guide to exploring
-        the beautiful country of Ethiopia. Discover historical
-        places, natural attractions, cultural experiences,
-        and comfortable places to stay.
-    </p>
-
-    <h2>Popular Destinations</h2>
-
-    <h3>Lalibela</h3>
-
-    <img src="images/lalibela.jpg"
-         alt="Rock-hewn churches of Lalibela"
-         width="200" height="150">
-
-    <p>
-        Lalibela is famous for its amazing rock-hewn churches
-        and historical religious sites.
-    </p>
-
-    <h3>Sof Omar Cave</h3>
-
-    <img src="images/SofOmarCave.jpg"
-         alt="Inside Sof Omar Cave"
-         width="200" height="150">
-    <p>
-        Sof Omar Cave is one of the largest and most beautiful
-        natural cave systems in Ethiopia.
-    </p>
-    <h3>Addis Ababa</h3>
-    <video width="260" controls>
-        <source src="videos/addisababa.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-    <p>
-        Addis Ababa is the capital city of Ethiopia and offers a mix of modernity and tradition.
-    </p>
-
-    <h2>Explore More Destinations</h2>
-
-    <ul>
-        <li>Simien Mountains - Trekking and wildlife</li>
-        <li>Addis Ababa - Museums, coffee and food</li>
-        <li>Lake Tana - Island monasteries</li>
-        <li>Axum - Ancient history and obelisks</li>
-        <li>Harar - Historic city and culture</li>
-    </ul>
-
-    <h2>Why Visit Ethiopia?</h2>
-
-    <p>
-        Ethiopia offers beautiful landscapes, ancient history,
-        unique cultures, traditional food, and unforgettable
-        travel experiences.
-    </p>
-
-</main>
-
-<footer>
-
-    <h3>Contact Us</h3>
-
-    <p>
-        Email:
-        <a href="mailto:info@visitethiopia.com">
-            info@visitethiopia.com
+        <a href="index.html" class="logo">
+            Visit<span>Ethiopia</span>
         </a>
-    </p>
 
-    <p>&copy; 2026 Visit Ethiopia. All rights reserved.</p>
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="booking.html">Accommodation</a>
+        </nav>
 
-</footer>
+        <a href="booking.html" class="nav-button">
+            Book Your Stay
+        </a>
 
-</body>
-</html>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-label">WELCOME TO ETHIOPIA</span>
+
+            <h1>
+                Discover the Beauty<br>
+                of <span>Ethiopia</span>
+            </h1>
+
+            <p>
+                From ancient history to breathtaking landscapes,
+                discover unforgettable experiences and find
+                your perfect place to stay.
+            </p>
+
+            <a href="destinations.html" class="hero-button">
+                Explore Destinations →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/lalibela.jpg" alt="Beautiful historic landscape of Lalibela">
+        </div>
+
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <div class="search-heading">
+            <h2>Where would you like to go?</h2>
+            <p>Start planning your Ethiopian adventure.</p>
+        </div>
+
+        <form action="booking.html" class="search-form">
+
+            <div class="search-field">
+                <label for="destination">Destination</label>
+                <input type="text" id="destination"
+                    name="destination" placeholder="Where are you going?">
+            </div>
+
+            <div class="search-field">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" name="checkin">
+            </div>
+
+            <div class="search-field">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" name="checkout">
+            </div>
+
+            <div class="search-field">
+                <label for="guests">Guests</label>
+                <input type="number" id="guests"
+                    name="guests" min="1" placeholder="Number of guests">
+            </div>
+
+            <button type="submit" class="search-button">
+                Search
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Popular Destinations -->
+    <section class="destinations-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">EXPLORE ETHIOPIA</span>
+                <h2>Popular Destinations</h2>
+                <p>Explore extraordinary places across Ethiopia.</p>
+            </div>
+
+            <a href="destinations.html">View all destinations →</a>
+        </div>
+
+
+        <div class="destination-grid">
+
+            <article class="destination-card">
+
+                <img src="images/lalibela.jpg"
+                    alt="Historic rock-hewn churches of Lalibela">
+
+                <div class="card-content">
+                    <h3>Lalibela</h3>
+                    <p>Discover Ethiopia's remarkable rock-hewn churches.</p>
+                    <a href="destinations.html">Explore destination →</a>
+                </div>
+
+            </article>
+
+
+            <article class="destination-card">
+
+                <img src="images/SofOmarCave.jpg"
+                    alt="Sof Omar Cave in Ethiopia">
+
+                <div class="card-content">
+                    <h3>Sof Omar Cave</h3>
+                    <p>Experience the beauty of one of Africa's remarkable cave systems.</p>
+                    <a href="destinations.html">Explore destination →</a>
+                </div>
+
+            </article>
+
+
+            <article class="destination-card text-card">
+
+                <div class="card-placeholder">
+                    <span>Discover More</span>
+                </div>
+
+                <div class="card-content">
+                    <h3>Explore More of Ethiopia</h3>
+                    <p>Discover the mountains, valleys, cities and communities waiting to be explored.</p>
+                    <a href="destinations.html">See more places →</a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Discover Ethiopia Video -->
+
+<section class="video-section">
+
+    <div class="video-heading">
+        <span class="section-label">THE CAPITAL CITY</span>
+        <h2>A Glimpse of Addis Ababa</h2>
+        <p>Discover Addis Ababa from above — a city of modern
+    architecture, vibrant streets and beautiful city views.</p>
+    </div>
+
+    <div class="video-container">
+        <video controls>
+            <source src="videos/addisababa.mp4" type="video/mp4">
+            Your browser does not support this video.
+        </video>
+    </div>
+
+</section>
+    <!-- Ethiopian Culture -->
+    <section class="culture-section">
+
+        <div class="culture-content">
+
+            <span class="section-label">ONE COUNTRY, MANY STORIES</span>
+
+            <h2>Experience the Diversity of Ethiopia</h2>
+
+            <p>
+                Ethiopia is home to many peoples, languages,
+                traditions and cultures. Discover the heritage
+                of Oromo, Amhara, Tigray, Afar, Somali, Sidama
+                and other communities.
+            </p>
+
+            <p>
+                Experience traditional food, music, clothing,
+                festivals, local hospitality and the unique
+                stories of different regions.
+            </p>
+
+            <a href="destinations.html" class="culture-button">
+                Discover Ethiopian Culture →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Visit Ethiopia -->
+    <section class="why-section">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-label">YOUR JOURNEY STARTS HERE</span>
+                <h2>Why Visit Ethiopia?</h2>
+            </div>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature">
+                <h3>Rich History</h3>
+                <p>Explore ancient civilizations, historic cities and remarkable heritage sites.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Natural Beauty</h3>
+                <p>Discover beautiful mountains, lakes, caves and unforgettable landscapes.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Unique Cultures</h3>
+                <p>Experience the traditions and hospitality of Ethiopia's diverse communities.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Places to Stay</h3>
+                <p>Find accommodation for different travel styles and budgets.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Final Call to Action -->
+    <section class="booking-banner">
+
+        <h2>Ready to Explore Ethiopia?</h2>
+
+        <p>
+            Start planning your journey and find a place
+            to stay for your next adventure.
+        </p>
+
+        <a href="booking.html">Plan Your Stay →</a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>Visit Ethiopia</h2>
+                <p>Discover Ethiopia. Experience more.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
