@@ -62,3 +62,194 @@ nav a:hover {
     color: #222;
     border-radius: 5px;
 }
+/* DAY 2 - Professional Layout */
+
+/* Content Sections */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Images */
+
+main img,
+section img {
+    width: 100%;
+    max-width: 450px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px 0;
+    transition: transform 0.3s ease;
+}
+
+main img:hover,
+section img:hover {
+    transform: scale(1.02);
+}
+
+/* Lists */
+
+main ul,
+section ul {
+    padding-left: 25px;
+}
+
+main li,
+section li {
+    margin-bottom: 10px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #176b45;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+tr:hover {
+    background-color: #f4f8f5;
+}
+
+/* Booking Form */
+
+form {
+    max-width: 650px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #176b45;
+    box-shadow: 0 0 5px rgba(23, 107, 69, 0.2);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Buttons */
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: #176b45;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 10px 5px 0 0;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #104d31;
+}
+
+input[type="reset"] {
+    background-color: #777777;
+}
+
+input[type="reset"]:hover {
+    background-color: #555555;
+}
+
+/* Video */
+
+video {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav li {
+        margin: 5px;
+    }
+
+    main {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
